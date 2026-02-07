@@ -1,0 +1,8 @@
+2026-02-06 10:12:15 ERROR Connection refused on database server db-prod-01
+2026-02-06 10:12:16 WARNING Retry attempt 1 for connection to db-prod-01
+2026-02-06 10:12:17 INFO Connection established on retry attempt 2
+2026-02-06 10:15:22 ERROR Timeout while fetching data from service api-user-01
+2026-02-06 10:15:23 WARNING Retrying API request after 2 seconds
+2026-02-06 10:15:25 INFO API request successful on retry
+2026-02-06 10:20:11 ERROR Disk usage exceeded 90% on server app-prod-03
+2026-02-06 10:20:12 INFO Alert sent to sysadmin@example.com
